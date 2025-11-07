@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Inneer Balance | Samantha Chávez</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --bg:#ffffff;
+      --muted:#f7f5f3;
+      --coral:#f6a99a;
+      --wine:#7b2e3e;
+      --text:#2b2b2b;
+      --accent:#c76a6a;
+      --max-width:1100px;
+    }
+    *{box-sizing:border-box}
+    body{font-family:Poppins,system-ui,Arial; margin:0; color:var(--text); background:var(--bg);}
+    .container{max-width:var(--max-width); margin:0 auto; padding:28px}
+    header{padding:28px 0}
+    .nav{display:flex;align-items:center;justify-content:space-between}
+    .brand{display:flex;align-items:center;gap:12px}
+    .logo{width:54px;height:54px;border-radius:12px;background:linear-gradient(135deg,var(--coral),var(--wine));display:flex;align-items:center;justify-content:center;color:white;font-weight:700;font-family:Playfair Display;font-size:20px}
+    .brand h1{margin:0;font-family:Playfair Display;font-size:20px}
+    .cta a{background:var(--wine);color:white;padding:10px 14px;border-radius:10px;text-decoration:none;font-weight:600}
+    .hero{display:grid;grid-template-columns:1fr;gap:24px;align-items:center;padding:24px 0}
+    .hero-inner{background:var(--muted);border-radius:18px;padding:28px;display:flex;gap:24px;flex-direction:column}
+    .hero-text h2{font-family:Playfair Display;margin:0;font-size:28px}
+    .hero-text p{margin:10px 0 0 0;line-height:1.5}
+    .btn{padding:10px 16px;border-radius:10px;text-decoration:none;font-weight:600}
+    .btn-primary{background:var(--coral);color:white}
+    .btn-outline{background:transparent;border:2px solid var(--wine);color:var(--wine)}
+    .hero-image{border-radius:14px;overflow:hidden;min-height:180px;background:linear-gradient(180deg, rgba(123,46,62,0.06), rgba(246,169,154,0.06));display:flex;align-items:center;justify-content:center}
+    .hero-image img{width:100%;height:100%;object-fit:cover;display:block}
+    section{padding:28px 0}
+    .grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+    .card{background:white;border-radius:12px;padding:18px;box-shadow:0 6px 18px rgba(10,10,10,0.04)}
+    footer{padding:18px 0;border-top:1px solid #f0eaea;margin-top:18px;text-align:center;font-size:14px}
+    @media (min-width:800px){.hero{grid-template-columns:1fr 460px}.hero-text h2{font-size:36px}}
+    @media (max-width:799px){.grid-3{grid-template-columns:1fr}}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header class="nav">
+      <div class="brand">
+        <div class="logo">IB</div>
+        <div>
+          <h1>Inneer Balance</h1>
+          <div style="font-size:13px;color:#6b6b6b">Samantha Chávez — Estudiante de Nutrición, USFQ</div>
+        </div>
+      </div>
+      <div class="cta"><a href="#contact">Agenda tu consulta</a></div>
+    </header>
+    <main>
+      <section class="hero">
+        <div class="hero-inner">
+          <div class="hero-text">
+            <h2>“Cuidarte también es un acto de amor.”</h2>
+            <p>Hola — soy <strong>Samantha Chávez</strong>, estudiante de Nutrición en la USFQ. Acompaño a personas a encontrar un equilibrio alimentario real y sostenible, mediante planes personalizados, educación y acompañamiento consciente.</p>
+            <a class="btn btn-primary" href="#contact">Agenda tu consulta</a>
+            <a class="btn btn-outline" href="#services">Ver servicios</a>
+          </div>
+          <div class="hero-image">
+            <img src="https://images.unsplash.com/photo-1540420773422-6d4c9f1b0f7b?q=80&w=1400&auto=format&fit=crop" alt="Alimentos frescos y balanceados"/>
+          </div>
+        </div>
+      </section>
+      <section id="services">
+        <h2 style="font-family:Playfair Display">Servicios</h2>
+        <div class="grid-3">
+          <div class="card"><h3>Planes personalizados</h3><p>Evaluación nutricional inicial, plan alimentario adaptado y seguimiento regular.</p></div>
+          <div class="card"><h3>Educación nutricional</h3><p>Aprende a leer etiquetas, planificar menús y entender tus señales de hambre/saciedad.</p></div>
+          <div class="card"><h3>Talleres y asesorías</h3><p>Talleres prácticos para grupos y asesorías online o presenciales.</p></div>
+        </div>
+      </section>
+      <section id="contact">
+        <h2 style="font-family:Playfair Display">Contacto</h2>
+        <p><strong>Instagram:</strong> <a href="https://www.instagram.com/inneerbalance" target="_blank">@inneerbalance</a></p>
+        <p><strong>WhatsApp:</strong> <a href="https://wa.me/593963681527" target="_blank">096 368 1527</a></p>
+        <p><strong>Email:</strong> <a href="mailto:samanthatapia188@gmail.com">samanthatapia188@gmail.com</a></p>
+      </section>
+    </main>
+    <footer>
+      <div>Inneer Balance • Samantha Chávez — Estudiante de Nutrición, USFQ</div>
+      <div style="margin-top:6px;font-size:13px;color:#9a9a9a">© <span id="year"></span> Inneer Balance. Todos los derechos reservados.</div>
+    </footer>
+  </div>
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>
